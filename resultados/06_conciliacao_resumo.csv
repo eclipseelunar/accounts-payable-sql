@@ -1,0 +1,4 @@
+situacao,linhas,valor_reais
+Conciliado (sistema = banco),190,2084533.51
+"Pago no sistema, ainda fora do extrato",1,6057.97
+Saída no extrato sem pagamento no sistema,53,11357.04

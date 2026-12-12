@@ -1,0 +1,19 @@
+id,nome,categoria,prazo_dias,forma_pagamento
+1,Nuvem Alfa Serviços de TI,Nuvem e hospedagem,30,PIX
+2,Licenças Beta Software,Software,30,PIX
+3,Telecom Gama,Internet e telefonia,15,Boleto
+4,Energia Delta,Energia elétrica,10,Boleto
+5,Águas do Vale,Água e esgoto,10,Boleto
+6,Imobiliária Ômega,Aluguel,5,TED
+7,Limpeza Sigma,Limpeza,30,PIX
+8,Segurança Kappa,Vigilância,30,PIX
+9,Agência Lambda,Publicidade,45,TED
+10,Mídia Digital Theta,Anúncios online,30,PIX
+11,Eventos Épsilon,Eventos,30,TED
+12,Contabilidade Zeta,Contabilidade,15,PIX
+13,Consultoria Xi,Consultoria,30,TED
+14,Advocacia Eta,Jurídico,30,PIX
+15,Papelaria Iota,Material de escritório,30,PIX
+16,Fretes Pi,Logística,20,PIX
+17,Benefícios Mu,Vale-refeição,10,Boleto
+18,Treinamentos Nu,Capacitação,30,PIX

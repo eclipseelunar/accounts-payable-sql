@@ -1,0 +1,22 @@
+name: Testes
+
+# A cada push, gera os dados, roda todas as consultas e confere se os números fecham.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar os dados
+        run: python gerar_dados.py
+      - name: Rodar as consultas
+        run: python rodar.py
+      - name: Conferir os resultados
+        run: python -m unittest discover -s tests -v
